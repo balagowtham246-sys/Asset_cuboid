@@ -1,0 +1,25 @@
+# Maven / Java
+target/
+*.jar
+*.war
+*.ear
+*.class
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.env
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Agent Plans and logs
+implementation_plan.md
+task.md
+walkthrough.md
+.agents/
+boot.log
